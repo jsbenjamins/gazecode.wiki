@@ -1,0 +1,1 @@
+This will be a section where I'll post updates that are not upgrades of the software yet, but soon will be.
